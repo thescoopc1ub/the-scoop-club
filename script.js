@@ -1,4 +1,3 @@
-script.js
 // ==============================
 // THE SCOOP CLUB
 // script.js
